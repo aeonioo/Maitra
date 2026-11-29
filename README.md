@@ -137,7 +137,7 @@ maithili-medical-llm/
 Requirements: T4 GPU, Internet enabled, Hugging Face `HF_TOKEN` with Write access in Kaggle Secrets, and accepted IndicTrans2 / Gemma model terms.
 
 1. Run `maithili_pipeline_kaggle.ipynb` for extraction, cleaning and translation.
-2. Start with `TEST = 20`, then set `TEST = None` for the full run.
+2. Start with `TEST = None` for the full run.
 3. Run `maithili_gemma_refine_kaggle.ipynb` for refinement. It restores progress from the private Hugging Face repository.
 
 **Local execution**
