@@ -1,5 +1,10 @@
 
 # Maitra
+
+<p align="center">
+  <img src="assets/maitra-sketchy-relay-charcoal.svg" width="100%" alt="MAITRA — Maithili Medical Dialogue"/>
+</p>
+
 ### Maithili Medical Dialogue Dataset & Domain-Specific LLM
 
 Maitra is a language-resource and model adaptation project that converts English medical conversations into **everyday Maithili (Devanagari)** and prepares them for domain specific LLM fine-tuning. The goal is to make basic health information more accessible to Maithili speakers who primarily encounter medical content in English or formal Hindi.
